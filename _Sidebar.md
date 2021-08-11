@@ -1,3 +1,3 @@
 # ShitWiki
-- [Content](https://github.com/Pietro303HD/ShitShow/wiki/Content)
+- Content
   - Blocks
