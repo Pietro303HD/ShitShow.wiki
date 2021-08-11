@@ -1,0 +1,3 @@
+# ShitWiki
+## Content
+### Blocks
